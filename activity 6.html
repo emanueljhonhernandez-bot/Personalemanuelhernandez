@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SDIHS Student Portfolio</title>
+<link rel="shortcut icon"
+      href="Messenger_creation_E89F3987-B4BF-4197-B7D9-3F7B32F8447D.jpeg"
+      type="image/x-icon">
+<style>
+ 
+/* HEADER AND FOOTER */
+header, footer {
+  background: Green;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-radius: 25px;
+}
+header img {
+  border-radius: 2000px;
+  width: 255px;
+  height: 250px;
+}
+/* TOP NAVIGATION */
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: yellow;
+}
+li {
+  float: left;
+}
+li a, .dropbtn {
+  display: inline-block;
+  color: red;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+li a:hover, .dropdown:hover .dropbtn {
+  background-color: lightgreen;
+}
+/* FOOTER */
+footer {
+  background:Green;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 15px 5px;
+  gap: 15px;
+}
+.member {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+.member img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 25px;
+  border: 3px solid white;
+}
+.member p {
+  font-size: 14px;
+  font-weight: bold;
+}
+/* DROPDOWN MENU */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: yellow;
+  min-width: 180px;
+  z-index: 1;
+}
+.dropdown-content a {
+  color: red;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+.dropdown-content a:hover {
+  background-color: lightgreen;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+/* CONTAINER */
+.container {
+  display: flex;
+  align-items: stretch;
+  min-height: 400px;
+  background: white;
+}
+/* SIDEBAR */
+nav.sidebar {
+  width: 200px;
+  background: #e6e6e6;
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+nav.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+nav.sidebar li {
+  float: none;
+  margin-bottom: 12px;
+}
+nav.sidebar a {
+  display: block;
+  padding: 12px;
+  text-decoration: none;
+  color: red;
+  font-weight: bold;
+  cursor: pointer;
+}
+nav.sidebar a:hover {
+  background-color: lightgreen;
+}
+/* MAIN CONTENT */
+main#content {
+  flex: 1;
+  padding: 20px;
+  background: #f8f8f8;
+  overflow-y: auto;
+}
+/* FOOTER */
+footer {
+  margin-top: 0;
+}
+/* TERM 1 PICTURES */
+.term1-pic {
+  width: 220px;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 4px solid #001f99;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  display: inline-block;
+  margin: 15px;
+}
+/* MARQUEE BOX */
+.marquee-box {
+  background-color: #eef3ff;
+  border: 2px solid #001f99;
+  border-radius: 10px;
+  padding: 25px 15px;
+  margin-top: 20px;
+  overflow: hidden;
+}
+marquee {
+  color: #001f99;
+  font-weight: bold;
+  font-size: 24px;
+}
+/* GOODBYE DESIGN */
+.goodbye {
+  text-align: center;
+  padding: 50px 10px;
+}
+.goodbye h1 {
+  color: #0066cc;
+  font-size: 50px;
+}
+.goodbye p {
+  color: #001f99;
+  font-size: 20px;
+}
+/* RESPONSIVE */
+@media screen and (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+  nav.sidebar {
+    width: auto;
+  }
+  li {
+    float: none;
+  }
+  .term1-pic {
+    max-width: 90%;
+  }
+}
+</style>
+</head>
+<body>
+<!-- HEADER -->
+<header>
+<img src="Messenger_creation_E89F3987-B4BF-4197-B7D9-3F7B32F8447D.jpeg">
+  <h2>SDIHS</h2>
+  <h4>Santo Domingo Integrated High School</h4>
+  <p>Batang Santo likas na mabait, matalino, at aktibo!</p>
+</header>
+<!-- TOP NAVIGATION -->
+<ul>
+  <li>
+    <li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn"onclick="loadContent('Home')">Home</a>
+  </li>
+  <li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn"
+       onclick="loadContent('term1')">Guide</a>
+    
+  </li>
+  <li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn"onclick="loadContent('content')">Content</a>
+    
+  </li>
+  <li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn"onclick="loadContent('Information')">Information</a>
+</li>
+    <div class="dropdown-content">
+      <a href="group.html">
+        About us
+      </a>
+    </div>
+  </li>
+ <li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn"onclick="loadContent('Activities')">Activities</a>
+</li>
+    <div class="dropdown-content">
+      <a href="group.html">
+        About us
+      </a>
+    </div>
+  </li>
+<li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn"onclick="loadContent('Assessment')">Assessment</a>
+</li>
+    <div class="dropdown-content">
+      <a href="group.html">
+        About us
+      </a>
+    </div>
+  </li>
+<li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn"onclick="loadContent('Enrichment Activities')">Enrichment Activities</a>
+</li>
+    <div class="dropdown-content">
+      <a href="group.html">
+        About us
+      </a>
+    </div>
+  </li>
+  <li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn"onclick="loadContent('About')">About</a>
+</li>
+    <div class="dropdown-content">
+      <a href="group.html">
+        About us
+      </a>
+    </div>
+  </li>
+</ul>
+<!-- SIDEBAR AND MAIN CONTENT -->
+<div class="container">
+  <!-- SIDEBAR -->
+  <nav class="sidebar">
+    <ul>
+      <li><a onclick="loadContent('home')">Performance Standard</a></li>
+      <li><a onclick="loadContent('info1')">Content Standard</a></li>
+      <li><a onclick="loadContent('info2')">Learning Competency</a></li>
+      <li><a onclick="loadContent('info3')">References</a></li>
+    </ul>
+  </nav>
+  <!-- MAIN CONTENT -->
+  <main id="content">
+    <h1>Grade 8</h1>
+    <p><strong>Tle-Industrial Arts</strong></p>
+    <p><strong>Third Term</strong></p>
+  </main>
+</div>
+<!-- FOOTER -->
+<footer>
+  <!-- FOOTER -->
+<footer>
+  <div class="member">
+    <img src="ej.jpg">
+    <p>Jhon Emanuel T. Hernandez</p>
+  </div>
+  <div class="member">
+    <img src="Messenger_creation_3B2FCA8A-CA66-4BDB-8DB3-C66E4F44C01F.jpeg">
+    <p>Precious Kate Sarsaba</p>
+  </div>
+  <div class="member">
+    <img src="IMG_20261119_145212_690@1433522674.jpg">
+    <p>Marjorie Villamor</p>
+  </div>
+</footer>
+</footer>
+<!-- JAVASCRIPT -->
+<script>
+function loadContent(section) {
+  const content = document.getElementById('content');
+  if (section === 'home') {
+    content.innerHTML = `
+     
+<h1>Performance Standard</h1>
+      <p>
+        The learners perform simple diagnostics and simple troubleshooting in industrial arts services.
+      </p>
+    `;
+  } else if (section === 'info1') {
+    content.innerHTML = `
+      <h1>Content Standard</h1>
+      <p>None</p>
+    
+    `;
+  } else if (section === 'info2') {
+    content.innerHTML = `
+      <h2>Industrial Arts</h2>
+      <p>Discuss the component parts of industrial arts service.</p>
+    `;
+} else if (section === 'Home') {
+    content.innerHTML = `
+      <h1>Grade 8</h1>
+    <p><strong>Tle-Industrial Arts</strong></p>
+    <p><strong>Third Term</strong></p>
+    `;
+  } else if (section === 'info3') {
+    content.innerHTML = `
+  <h1>Reference</h1>
+   
+<p>* Department of Education (DepEd). 
+Technology and Livelihood Education (TLE)-Industrial Arts Learning Materials.</p>
+<p>* Department of Education (DepEd). 
+K to 12 Basic Education Curriculum-Technology and Livelihood Education (TLE).</p>
+<p>* TESDA. Training Regulations for Construction, Electrical Installation and Maintenance, and Automotive Servicing.</p>
+<p>* DepEd Learning Resource Portal.</p>
+<p>* TESDA Official Website.</p>
+     
+    `;
+  } else if (section === 'Information') {
+    content.innerHTML = `
+    
+    
+<h1>Information About Industrial Arts</h1>
+<p>
+    Industrial Arts is a branch of Technology and Livelihood Education (TLE) that teaches students practical skills in using tools, equipment, and materials to create, repair, install, and maintain different products and structures. It focuses on developing knowledge and skills in construction, electrical-electronics, and automotive services. It also teaches students the importance of safety, proper use of tools, cleanliness, and following correct procedures when performing different tasks.
+</p>
+<p>
+    Industrial Arts helps students become more creative, responsible, and resourceful. It provides opportunities to learn useful skills that can be applied at home, in the community, and in future careers. Through these activities, students can understand how different systems, machines, and structures work.
+</p>
+<h2>Component Parts of Industrial Arts Services</h2>
+<p>
+    Industrial Arts Services are divided into different areas that focus on building, installing, repairing, and maintaining structures, electrical systems, and vehicles. Each component has its own purpose and importance in our daily lives.
+</p>
+<h3>1. Construction Services</h3>
+<p>
+    Construction Services involve building, installing, repairing, and maintaining houses, buildings, and other structures. It includes different systems and materials that help make buildings safe, comfortable, and useful. Workers in this field need proper knowledge of construction materials, tools, measurements, and safety procedures.
+</p>
+<p>
+    <b>Residential Structure</b> - Refers to houses and other buildings designed for people to live in. It involves planning, building, and repairing different parts of a house, such as walls, floors, roofs, doors, and windows. A strong residential structure provides shelter, protection, and comfort for families.
+</p>
+<p>
+    <b>Sewerage System</b> - Refers to a system of pipes and other facilities that collect and carry wastewater away from houses and buildings. It helps maintain cleanliness and proper sanitation by directing used water to appropriate treatment or disposal facilities. Proper maintenance prevents blockages, leaks, and sanitation problems.
+</p>
+<p>
+    <b>Electrical Wiring</b> - Involves installing and maintaining wires, switches, outlets, and other electrical connections in houses and buildings. It allows electricity to flow and provide power to lights, appliances, and equipment. Proper electrical wiring is important to ensure the safe and efficient use of electricity.
+</p>
+<p>
+    <b>Water System (Hot and Cold Water)</b> - Refers to the pipes and connections that supply clean hot and cold water to different parts of a house or building. It provides water for drinking, cooking, bathing, washing, and cleaning. A properly maintained water system helps ensure a reliable water supply and prevents leaks and water wastage.
+</p>
+<p>
+    <b>Fixtures</b> - Refer to equipment and items installed in houses and buildings to make them more useful and comfortable. Examples include sinks, faucets, toilets, showerheads, lamps, and other installed equipment. Fixtures help people perform daily activities more easily and improve the function of different areas in a building.
+</p>
+<h3>2. Electrical-Electronics Services</h3>
+<p>
+    Electrical-Electronics Services focus on installing, assembling, testing, repairing, and maintaining electrical and electronic systems. These services are important because many devices and appliances that people use every day depend on electricity and electronic components. This field requires knowledge of circuits, electrical components, tools, and safety practices.
+</p>
+<p>
+    <b>Electrical Circuit</b> - Refers to a complete path through which electric current flows. It is made up of different components such as a power source, wires, switches, and electrical loads. Electrical circuits are used to operate lights, fans, appliances, and other electrical devices. Understanding how circuits work helps in identifying basic electrical problems.
+</p>
+<p>
+    <b>Electronics Circuit</b> - Refers to a combination of electronic components connected together to perform specific functions. These components may include resistors, capacitors, diodes, transistors, and integrated circuits. Electronics circuits are commonly found in televisions, radios, computers, mobile phones, and other electronic devices. They help control, process, and transmit electrical signals.
+</p>
+<h3>3. Automotive and Small Engine Services</h3>
+<p>
+    Automotive and Small Engine Services involve inspecting, maintaining, and repairing vehicles and small engines. These services help keep vehicles and machines in good working condition. They also focus on identifying problems, checking different vehicle components, and ensuring that machines operate properly and safely.
+</p>
+<p>
+    <b>Engine</b> - The engine is the main part of a vehicle or machine that produces power to make it operate. It converts energy from fuel or another energy source into mechanical power. Regular inspection and maintenance help improve engine performance, prevent problems, and extend its useful life.
+</p>
+<p>
+    <b>Under Chassis</b> - Refers to the parts located underneath a vehicle. These include important components that support the vehicle and help it move smoothly. The under chassis is inspected to check for damaged parts, loose connections, and other problems that may affect vehicle performance and safety.
+</p>
+<p>
+    <b>Electrical System</b> - Refers to the electrical components of a vehicle, including the battery, alternator, starter, lights, and wiring. It supplies and distributes electrical power to different parts of the vehicle. A properly working electrical system helps the vehicle start and allows its electrical equipment to function correctly.
+</p>
+<p>
+    <b>Steering System</b> - Refers to the system that allows the driver to control the direction of a vehicle. It includes components such as the steering wheel and other connected parts that help turn the wheels. Proper maintenance of the steering system is important for smooth handling and safe driving.
+</p>
+<p>
+    <b>Brake System</b> - Refers to the system responsible for slowing down or stopping a vehicle. It includes components such as brake pads, brake discs, brake drums, and other related parts. Regular inspection and maintenance are important to make sure the brakes work properly and help prevent accidents.
+</p>
+<h2>Importance of Industrial Arts Services</h2>
+<p>
+    Industrial Arts Services play an important role in everyday life because they help people build and maintain safe houses, use electrical equipment properly, and keep vehicles in good condition. These services also help improve the quality of life by providing useful products, facilities, and solutions to different problems.
+</p>
+<p>
+    Learning Industrial Arts also develops important skills such as critical thinking, problem-solving, creativity, patience, teamwork, and responsibility. Students learn how to use tools properly, follow instructions, observe safety rules, and complete tasks carefully. These skills can be useful in different jobs and future careers.
+</p>
+<h2>Safety Practices in Industrial Arts</h2>
+<p>
+    Safety is very important when performing Industrial Arts activities because students work with tools, equipment, materials, electricity, and machines. Following safety rules helps prevent accidents and injuries.
+</p>
+<p>
+    Some important safety practices include wearing appropriate personal protective equipment, using the correct tools for each task, keeping the workplace clean and organized, following instructions, and checking tools and equipment before use. Students should also ask for guidance from their teacher when performing tasks they do not understand.
+</p>
+<h2>Conclusion</h2>
+<p>
+    Industrial Arts helps students develop practical skills, creativity, and knowledge in construction, electrical-electronics, and automotive services. Each component plays an important role in building and maintaining structures, operating electrical devices, and keeping vehicles in good condition.
+</p>
+<p>
+    Through learning Industrial Arts, students become more responsible, resourceful, and prepared to handle practical tasks in everyday life. It also provides valuable knowledge and skills that can help them in their future education, employment, and careers.
+</p>
+    `;
+  } else if (section === 'term1') {
+    content.innerHTML = `
+      <h1>Guide Card</h1>
+      <h2>Welcome Grade 8 Learners!</h2>
+      
+<p>This SIM is designed to help you understand the different component parts of Industrial Arts Services. Through various activities, you will learn about the parts and functions of construction, electrical-electronics, and automotive services. These lessons will help improve your knowledge and skills in identifying the different components used in each service.
+Answer the following questions:</p>
+<p>1. What are the different component parts of Industrial Arts Services?
+<p>2. Why is it important to know the different parts and functions of each industrial arts service?
+<p>3. How can understanding the component parts help you in performing basic tasks and activities in Industrial Arts?
+<h2>Content</h2>
+<p>* Diagnostics and Troubleshooting in Industrial Arts Services
+<p>* Electrical-Electronics Services
+<p>* Basic Troubleshooting Procedures
+<p>* Proper Use of Tools and Equipment
+<p>* Safety Precautions in Electrical Work
+    `;
+ } else if (section === 'content') {
+    content.innerHTML = `
+      <h2>Content Parts</h2>
+      <p>
+      <p>* Construction services
+    <p>* Residential structure
+    <p>* Sewerage system
+    <p>* Electrical wiring
+    <p>* Water system (hot & cold water)
+    <p>* Fixtures
+<p>* Electrical-electronics services
+    <p>* Electrical circuit
+    <p>* Electronics circuit
+<p>* Automotive and small engine
+    <p>* Engine
+    <p>* Under chassis
+    <p>* Electrical system
+    <p>* Steering system
+    <p>* Brake system
+      </p>
+    `;
+  } else if (section === 'goodbye') {
+    content.innerHTML = `
+      <div class="goodbye">
+        <marquee scrollamount="3">
+          <h1>GOODBYE!</h1>
+        </marquee>
+      </div>
+    `;
+} else if (section === 'Activities') {
+    content.innerHTML = `
+<h2>ACTIVITY IN INDUSTRIAL ARTS</h2>
+<p><b>Topic:</b> Component Parts of Industrial Arts Services</p>
+<h3>Activity 1: Multiple Choice</h3>
+<p><b>Direction:</b> Read each question carefully. Choose the letter of the correct answer from the choices below. Write your answer on a separate sheet of paper.</p>
+<p>1. Which service involves building houses and other structures?</p>
+<p>
+A. Automotive Services<br>
+B. Construction Services<br>
+C. Electrical Services<br>
+D. Electronics Services
+</p>
+<p>2. What component provides a system for carrying wastewater away from buildings?</p>
+<p>
+A. Sewerage System<br>
+B. Water System<br>
+C. Electrical Wiring<br>
+D. Fixtures
+</p>
+<p>3. Which component is responsible for supplying electricity inside a building?</p>
+<p>
+A. Engine<br>
+B. Steering System<br>
+C. Electrical Wiring<br>
+D. Brake System
+</p>
+<p>4. Which system supplies hot and cold water in a building?</p>
+<p>
+A. Sewerage System<br>
+B. Water System<br>
+C. Electrical Circuit<br>
+D. Engine
+</p>
+<p>5. Which service focuses on repairing and maintaining vehicles?</p>
+<p>
+A. Construction Services<br>
+B. Electrical Services<br>
+C. Automotive Services<br>
+D. Electronics Services
+</p>
+<p>6. What part of an automobile produces power to make it run?</p>
+<p>
+A. Engine<br>
+B. Brake System<br>
+C. Steering System<br>
+D. Under Chassis
+</p>
+<p>7. Which system controls the direction of a vehicle?</p>
+<p>
+A. Electrical System<br>
+B. Steering System<br>
+C. Brake System<br>
+D. Water System
+</p>
+<p>8. Which system is used to slow down or stop a vehicle?</p>
+<p>
+A. Engine<br>
+B. Under Chassis<br>
+C. Brake System<br>
+D. Electrical Circuit
+</p>
+<p>9. What service involves working with electrical circuits?</p>
+<p>
+A. Construction Services<br>
+B. Electrical-Electronics Services<br>
+C. Automotive Services<br>
+D. Plumbing Services
+</p>
+
+<p>10. Which circuit is commonly used in electronic devices?</p>
+<p>
+A. Electronics Circuit<br>
+B. Sewerage System<br>
+C. Steering System<br>
+D. Water System
+</p>
+
+<hr>
+
+<h3>Activity 2: Matching Type</h3>
+
+<p><b>Direction:</b> Match the descriptions in Column A with the correct answers in Column B. Write the letter of the correct answer on the blank.</p>
+
+<p><b>Column A</b></p>
+<p>1. _____ Building and repairing houses.</p>
+<p>2. _____ A system that carries wastewater away.</p>
+<p>3. _____ Installation of electrical wires in a building.</p>
+<p>4. _____ A system that supplies hot and cold water.</p>
+<p>5. _____ Parts installed in a house, such as sinks and faucets.</p>
+<p>6. _____ A path where electricity flows.</p>
+<p>7. _____ A system that controls electronic devices.</p>
+<p>8. _____ The main part of a vehicle that produces power.</p>
+<p>9. _____ The lower part of a vehicle that supports its components.</p>
+<p>10. _____ A system that controls the direction of a vehicle.</p>
+<p>11. _____ A system used to slow down or stop a vehicle.</p>
+
+<p><b>Column B</b></p>
+
+<p>
+A. Engine<br>
+B. Water System<br>
+C. Brake System<br>
+D. Electrical Circuit<br>
+E. Residential Structure<br>
+F. Fixtures<br>
+G. Steering System<br>
+H. Sewerage System<br>
+I. Under Chassis<br>
+J. Electrical Wiring<br>
+K. Electronics Circuit
+</p>
+
+<hr>
+
+<h3>Activity 3: Scramble Letters</h3>
+
+<p><b>Topic:</b> Component Parts of Industrial Arts Services</p>
+
+<p><b>Direction:</b> Arrange the scrambled letters to form the correct word. Write your answer on the blank.</p>
+
+<p>1. SENREDTIIAL RUTSUCTRE - ____________________</p>
+
+<p>2. WESREAGE YSTSEM - ____________________</p>
+
+<p>3. LETRCEICAL WIRNIG - ____________________</p>
+
+<p>4. WEART YSTSEM - ____________________</p>
+
+<p>5. XTIUFERES - ____________________</p>
+
+<p>6. LETRCEICAL CIRCUTI - ____________________</p>
+
+<p>7. LETRCEONICS CIRCUTI - ____________________</p>
+
+<p>8. ENIGNE - ____________________</p>
+
+<p>9. DRENU HSSACIS - ____________________</p>
+
+<p>10. TEERINGS YSTSEM - ____________________</p>
+
+<p>11. KRAEB YSTSEM - ____________________</p>
+
+
+     
+    `;
+} else if (section === 'Assessment') {
+
+    content.innerHTML = `
+  <h2>ASSESSMENT IN INDUSTRIAL ARTS</h2>
+
+<p><b>Topic:</b> Component Parts of Industrial Arts Services</p>
+
+<p><b>Direction:</b> Read each statement carefully. Write TRUE if the statement is correct and FALSE if the statement is incorrect.</p>
+
+<p>1. Construction services include building residential structures.</p>
+
+<p>2. A sewerage system is used to supply electricity to a house.</p>
+
+<p>3. Electrical wiring helps distribute electricity inside a building.</p>
+
+<p>4. A water system provides hot and cold water.</p>
+
+<p>5. Fixtures are parts installed in a building for specific purposes.</p>
+
+<p>6. An engine is responsible for producing power in a vehicle.</p>
+
+<p>7. The under chassis is part of an automobile.</p>
+
+<p>8. The steering system helps control the direction of a vehicle.</p>
+
+<p>9. The brake system is used to increase the speed of a vehicle.</p>
+
+<p>10. Electrical circuits allow electricity to flow through connected components.</p>
+
+<p>11. Electronics circuits are used in electronic devices.</p>
+
+<p>12. Automotive services focus only on building houses.</p>
+
+<p>13. Electrical systems are important parts of vehicles.</p>
+
+<p>14. Construction services include installing water systems.</p>
+
+<p>15. Industrial Arts services help maintain and improve buildings, machines, and equipment.</p>
+
+     
+    `;
+} else if (section === 'Enrichment Activities') {
+
+    content.innerHTML = `
+  <h2>ENRICHMENT ACTIVITY IN INDUSTRIAL ARTS</h2>
+
+<p><b>Topic:</b> Component Parts of Industrial Arts Services</p>
+
+<p><b>Direction:</b> Complete each sentence by writing the correct word or phrase on the blank. Choose your answers from the word bank.</p>
+
+<h3>Word Bank</h3>
+
+<table border="1">
+<tr>
+<td>Residential Structure</td>
+<td>Engine</td>
+<td>Electrical Circuit</td>
+</tr>
+<tr>
+<td>Sewerage System</td>
+<td>Steering System</td>
+<td>Fixtures</td>
+</tr>
+<tr>
+<td>Water System</td>
+<td>Brake System</td>
+<td>Under Chassis</td>
+</tr>
+<tr>
+<td>Electrical Wiring</td>
+<td>Electronics Circuit</td>
+<td>Electrical System</td>
+</tr>
+</table>
+
+<h3>Fill in the Blanks</h3>
+
+<p>1. A __________ is a building designed for people to live in.</p>
+
+<p>2. The __________ carries wastewater away from houses and buildings.</p>
+
+<p>3. __________ is installed in buildings to provide electricity.</p>
+
+<p>4. The __________ supplies hot and cold water to a building.</p>
+
+<p>5. __________ are devices or equipment installed in a building for specific uses.</p>
+
+<p>6. The __________ produces power that makes a vehicle move.</p>
+
+<p>7. The __________ supports important parts located underneath a vehicle.</p>
+
+<p>8. The __________ controls the movement and direction of a vehicle.</p>
+
+<p>9. The __________ helps a vehicle slow down or stop safely.</p>
+
+<p>10. An __________ allows electric current to flow through connected components.</p>
+
+<p>11. An __________ is commonly found in devices such as televisions and radios.</p>
+
+<p>12. The __________ provides and distributes electrical power in a vehicle.</p>
+
+     
+    `;
+} else if (section === 'About') {
+
+    content.innerHTML = `
+  <h1>We Are!</h1>
+    <p><strong>10-Makiling</strong></p>
+
+    <p><strong></strong></p>
+    <a href="https://www.facebook.com/share/19peiRqP6B/">Jhon Emanuel T. Hernandez</a>
+
+    <p><strong></strong></p>
+    <a href="https://www.facebook.com/preciouskate.sarsaba">Precious Kate Sarsaba</a>
+
+    <p><strong></strong></p>
+    <a href="https://www.facebook.com/kyla.villamor.212508">Marjorie Villamor</a>
+    `;
+
+  }
+
+}
+
+</script>
+
+</body>
+</html>
